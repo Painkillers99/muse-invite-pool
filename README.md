@@ -1,4 +1,7 @@
 # 黑猫码池 · Muse 邀请码共享池
+> Muse 邀请码互助分享｜在线码池：https://muse-invite-pool.852019755.workers.dev/
+> 可直接领取邀请码，也可分享你的邀请码；加入 Muse 后 48 小时内在 App 设置页兑换。
+> Muse invite code sharing pool: claim an invite code or share yours; redeem in the Muse app settings within 48 hours after joining.
 
 免费领取 Muse 邀请码，有多的也留一个给下一位。独立社区项目，与 Meta 无关。
 
